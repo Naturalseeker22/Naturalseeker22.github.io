@@ -58,15 +58,6 @@ export default function Home() {
           ))}
         </motion.div>
       </section>
-
-      {/* Contact */}
-      <p className="text-sm text-zinc-500">
-        Reach me at{' '}
-        <a href="mailto:shivaco@bu.edu" className="text-emerald-400 border-b border-emerald-400/30 hover:border-emerald-400 transition-colors">
-          email
-        </a>
-      </p>
-
     </div>
   );
 }
